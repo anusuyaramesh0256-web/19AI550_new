@@ -1,5 +1,6 @@
-# Ex.No: 9  Implementation of RollarBall Design using Reinforcement Learning
-### DATE: 24/11/2026
+# Ex.No: 9  Implementation of RollarBall Design using Reinforcement Learning 
+### NAME: Yenuganti Prathyusha
+### DATE:  03/12/2026                                                                          
 ### REGISTER NUMBER : 212225220010
 ### AIM: 
 To write a program to design RollerBall and train the Rollerbal by Reinforcement learning  in Unity 
@@ -157,21 +158,12 @@ behaviors:
     max_steps: 500000
     time_horizon: 64
     summary_freq: 10000
-```
+ ```
+
 ### Output:
-### Before training 
-<img width="519" height="320" alt="image" src="https://github.com/user-attachments/assets/3d120f9e-c3b8-4c9e-8962-804d40b621b8" />
 
-### After training
-<img width="421" height="292" alt="image" src="https://github.com/user-attachments/assets/9e523f16-8704-40f9-b954-4e24f087aeb1" />
-
-
-
-
-
-
-
-
+<img width="519" height="320" alt="image" src="https://github.com/user-attachments/assets/df0e49af-9bea-42e8-a56f-b0078b0c3ea8" />
+<img width="421" height="292" alt="image" src="https://github.com/user-attachments/assets/6ef1e249-5f85-46e3-b554-1f26c5e932e8" />
 
 
 ### Result:
